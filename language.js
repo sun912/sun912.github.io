@@ -1,4 +1,5 @@
 const translations={
+ "비공개 글": "Private posts",
  "프로젝트 보기": "View projects",
  "검색": "Search",
  "프로젝트 검색": "Search projects",
